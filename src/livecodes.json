@@ -1,0 +1,32 @@
+{
+  "title": "Payment",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n  <meta charset=\"UTF-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n  <title>Payment</title>\r\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\r\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\r\n<link href=\"https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap\" rel=\"stylesheet\">\r\n</head>\r\n<body>\r\n  <div>\r\n  <img src=\"https://i.ibb.co/xSfcLjjR/mcsniffers.png\" class=\"small\" />\r\n</div>\r\n<a href=\"javascript:addfries();\">\r\n  <button>Add Fries</button>\r\n</a>\r\n<a href=\"javascript:addnuggets();\">\r\n  <button>Add Nuggets</button>\r\n</a>\r\n<p id=\"cost\">$0.00</p>\r\n<p>We’re really sorry, but we can only accept cash payments. We understand that this may be inconvenient, and we truly appreciate your understanding.</p>\r\n<p>We sincerely appreciate your choice to dine at McSniffer's! Your support means the world to us!</p>\r\n</body>\r\n</html>"
+  },
+  "style": {
+    "language": "css",
+    "content": "body {\r\n   background-color: yellow;\r\n   text-align: center;\r\n   font-family: 'Fredoka', sans-serif;\r\n   font-weight: 600;\r\n   color: #d2d2d2;\r\n}\r\n.small {\r\n  width: 300px;\r\n}\r\nbutton {\r\n  padding: 7px;\r\n  border-radius: 7px;\r\n  border: 0;\r\n  font-weight: 900;\r\n  font-family: 'Fredoka', sans-serif;\r\n  font-weight: 600;\r\n  color: #d2d2d2;\r\n  background-color: rgb(0, 145, 255);\r\n  box-shadow: 0px 0px 5px 2px rgb(0, 145, 255);;\r\n}"
+  },
+  "script": {
+    "language": "javascript",
+    "content": "let totalCost = 0;\r\n\r\n  // Function to add fries\r\n  function addfries() {\r\n    const friesPrice = 2.50; // Set the price for fries\r\n    totalCost += friesPrice;\r\n    updateCostDisplay();\r\n  }\r\n\r\n  // Function to add nuggets\r\n  function addnuggets() {\r\n    const nuggetsPrice = 3.00; // Set the price for nuggets\r\n    totalCost += nuggetsPrice;\r\n    updateCostDisplay();\r\n  }\r\n\r\n  // Function to update the displayed cost\r\n  function updateCostDisplay() {\r\n    document.getElementById('cost').textContent = `$${totalCost.toFixed(2)}`;\r\n  }"
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "46"
+}
